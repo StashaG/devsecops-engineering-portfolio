@@ -42,10 +42,10 @@ Projects will be added as they are developed and tested.
 
 | Project | Description | Status |
 |---|---|---|
-| Python Automation Scripts | Practical automation using Python | Learning |
-| Ansible Automation | Infrastructure configuration and management | Planned |
-| Terraform AWS Infrastructure | Cloud infrastructure provisioning | Planned |
-| DevSecOps CI/CD Pipeline | Integrating security into CI/CD workflows | Planned |
+| Python Automation Scripts | Practical automation using Python | Fundamentals Complete |
+| Ansible Automation | Infrastructure configuration and management | Learning |
+| Terraform AWS Infrastructure | Cloud infrastructure provisioning | Learning |
+| DevSecOps CI/CD Pipeline | Integrating security into CI/CD workflows | In Progress |
 | OpenShift Deployment | Application deployment and configuration | Planned |
 
 ## 📚 Current Learning Focus
