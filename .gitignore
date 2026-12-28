@@ -230,3 +230,11 @@ id_ed25519
 
 # Ansible sensitive files
 .vault_pass
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS thumbnail files
+._*

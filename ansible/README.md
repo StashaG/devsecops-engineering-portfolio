@@ -107,3 +107,10 @@ The following tests were performed:
 ## Project Status
 
 Completed – Initial Ansible server configuration and reusable webserver role implemented and tested.
+
+## Deployment Screenshot
+
+The screenshot below shows the custom website successfully deployed
+to an Ubuntu server using the Ansible webserver role.
+
+![Ansible Nginx Deployment](screenshots/nginx-deployment.png)
