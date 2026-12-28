@@ -42,11 +42,25 @@ Projects will be added as they are developed and tested.
 
 | Project | Description | Status |
 |---|---|---|
-| Python Automation Scripts | Practical automation using Python | Fundamentals Complete |
-| Ansible Automation | Infrastructure configuration and management | Learning |
-| Terraform AWS Infrastructure | Cloud infrastructure provisioning | Learning |
-| DevSecOps CI/CD Pipeline | Integrating security into CI/CD workflows | In Progress |
-| OpenShift Deployment | Application deployment and configuration | Planned |
+| [Ansible Server Configuration](ansible/) | Automated Ubuntu server configuration and Nginx deployment using Ansible playbooks, reusable roles, and Jinja2 templates. | Completed |
+| [Python Automation Scripts](python/) | Python scripts for system administration, API testing, and workflow automation. | In Progress |
+| [Terraform AWS Infrastructure](terraform/) | Infrastructure as Code projects for provisioning and managing AWS resources. | Planned |
+| [DevSecOps CI/CD Pipeline](devsecops/) | CI/CD automation incorporating security scanning, testing, and secure deployment practices. | Planned |
+| [OpenShift Deployment](openshift/) | Container application deployment and configuration using OpenShift. | Planned |
+
+## Recently Completed
+
+### Ansible Server Configuration & Reusable Webserver Role
+
+- Provisioned an Ubuntu 24.04 virtual machine using Multipass.
+- Configured SSH connectivity between the Ansible control node and managed server.
+- Automated Nginx installation and configuration.
+- Created a reusable Ansible role with tasks, handlers, defaults, and Jinja2 templates.
+- Deployed a custom website to the Ubuntu server.
+- Verified idempotency through repeated playbook execution.
+- Documented the implementation and added deployment screenshots.
+
+[View Ansible Project](ansible/)
 
 ## 📚 Current Learning Focus
 
