@@ -1,0 +1,11 @@
+---
+# Default settings for the webserver role
+
+webserver_package_name: nginx
+webserver_document_root: /var/www/html
+webserver_service_name: nginx
+webserver_service_enabled: true
+website_title: "My Ansible Lab"
+website_heading: "My First Ansible Deployment!"
+website_message: "This website was deployed using a reusable Ansible role."
+

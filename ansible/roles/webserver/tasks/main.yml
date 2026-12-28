@@ -1,0 +1,35 @@
+---
+- name: Update Ubuntu package cache
+  ansible.builtin.apt:
+    update_cache: true
+    cache_valid_time: 3600
+
+- name: Install web server
+  ansible.builtin.apt:
+    name: "{{ webserver_package_name }}"
+    state: present
+- name: Configure Nginx
+  ansible.builtin.template:
+    src: nginx.conf.j2
+    dest: /etc/nginx/sites-available/default
+    owner: root
+    group: root
+    mode: '0644'
+  notify: Restart nginx
+
+- name: Deploy custom website
+  ansible.builtin.template:
+    src: index.html.j2
+    dest: "{{ webserver_document_root }}/index.html"
+    owner: www-data
+    group: www-data
+    mode: '0644'
+
+- name: Ensure web server is running and enabled
+  ansible.builtin.service:
+    name: "{{ webserver_service_name }}"
+    state: started
+    enabled: "{{ webserver_service_enabled }}"
+
+
+

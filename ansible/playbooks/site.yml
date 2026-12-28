@@ -1,0 +1,8 @@
+---
+- name: Configure Ubuntu web servers using reusable roles
+  hosts: webservers
+  become: true
+
+  roles:
+    - webserver
+

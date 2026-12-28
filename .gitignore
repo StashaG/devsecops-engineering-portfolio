@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SSH private keys
+*.pem
+id_rsa
+id_ed25519
+.ssh/
+
+# Ansible sensitive files
+.vault_pass
