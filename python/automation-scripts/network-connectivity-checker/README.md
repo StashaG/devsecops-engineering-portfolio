@@ -69,6 +69,32 @@ FAILED: Unable to reach this.name.
 - Context managers
 - Main function and program entry point
 
+## Automated Testing
+
+I added automated unit tests using Python's built-in `unittest` framework to verify the network checker's behavior.
+
+The tests cover:
+
+- Successful network connections.
+- Hostname resolution failures.
+- Connection timeouts.
+
+I also used `unittest.mock` to simulate network responses and errors, allowing the tests to run without relying on an actual network connection.
+
+### Run the Tests
+
+From the project directory, run:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+### Test Results
+
+All three automated tests passed successfully.
+
+The tests verify that the script returns the expected results for successful connections and common network failures.
+
 ## Project Purpose
 
 This project was created to practice Python fundamentals and develop a basic network automation tool. It demonstrates how Python can be used to check network connectivity and handle common connection errors.
