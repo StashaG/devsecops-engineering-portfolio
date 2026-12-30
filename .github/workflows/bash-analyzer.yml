@@ -1,0 +1,30 @@
+name: Bash Directory Analyzer CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  bash-quality-checks:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install ShellCheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y shellcheck
+
+      - name: Run ShellCheck
+        run: |
+          shellcheck bash-scripting/directory-analyzer/directory_analyzer.sh
+          shellcheck bash-scripting/directory-analyzer/tests/test_directory_analyzer.sh
+
+      - name: Run automated tests
+        run: |
+          bash bash-scripting/directory-analyzer/tests/test_directory_analyzer.sh
+
