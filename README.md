@@ -4,9 +4,11 @@ Welcome to my DevSecOps Engineering Portfolio!
 
 I'm a technology professional expanding my skills in DevSecOps, automation engineering, cloud infrastructure, and secure software delivery.
 
-This repository documents my hands-on learning journey through practical labs, automation scripts, infrastructure-as-code projects, and security-focused engineering solutions.
+This repository showcases hands-on projects, automation scripts, infrastructure-as-code implementations, testing practices, and security-focused engineering solutions.
 
-My goal is to develop and demonstrate the skills needed to automate infrastructure, improve software quality, implement security practices, and support reliable cloud deployments.
+My focus is on building practical solutions that automate infrastructure, improve software quality, integrate security practices, and support reliable cloud deployments.
+
+![Bash Analyzer CI](https://github.com/stashag/devsecops-engineering-portfolio/actions/workflows/bash-analyzer.yml/badge.svg)
 
 ## 🛠️ Technical Skills & Technologies
 
@@ -24,10 +26,41 @@ My goal is to develop and demonstrate the skills needed to automate infrastructu
 
 *Technologies are being explored and developed through hands-on learning and projects.*
 
+## 🚀 Featured Projects
+
+### 1. Bash Directory Analyzer
+**Technologies:** Bash, Linux, ShellCheck, GitHub Actions
+
+A Bash automation script that analyzes directory contents, identifies the largest files, and generates a directory analysis report.
+
+- Implemented input validation and error handling.
+- Created reusable Bash functions.
+- Excluded system-generated files and directories from file analysis.
+- Developed automated tests (4/4 passing).
+- Integrated ShellCheck for static analysis.
+- Configured GitHub Actions for continuous integration.
+
+[View Bash Directory Analyzer](bash-scripting/directory-analyzer/)
+
+### 2. Ansible Server Configuration & Reusable Webserver Role
+**Technologies:** Ansible, Ubuntu 24.04, Nginx, YAML, Jinja2
+
+Automated Ubuntu server configuration and Nginx deployment using Ansible playbooks and a reusable role.
+
+- Provisioned an Ubuntu virtual machine using Multipass.
+- Configured SSH connectivity.
+- Automated Nginx installation and configuration.
+- Created reusable Ansible tasks, handlers, defaults, and Jinja2 templates.
+- Deployed a custom website.
+- Verified idempotency through repeated playbook execution.
+
+[View Ansible Project](ansible/)
+
 ## 📂 Repository Structure
 
+- **bash-scripting/** – Bash automation scripts and testing.
 - **python/** – Python programming, scripting, and automation.
-- **ansible/** – Configuration management, playbooks, and automation.
+- **ansible/** – Configuration management, playbooks, and reusable roles.
 - **terraform/** – Infrastructure as Code and AWS provisioning.
 - **devsecops/** – Security scanning, secrets management, and CI/CD.
 - **openshift/** – Container deployments and platform configurations.
@@ -35,32 +68,6 @@ My goal is to develop and demonstrate the skills needed to automate infrastructu
 - **docker-kubernetes/** – Containerization and orchestration.
 - **projects/** – End-to-end engineering and automation projects.
 - **docs/** – Technical documentation, architecture, and learning notes.
-
-## 🚀 Featured Projects
-
-Projects will be added as they are developed and tested.
-
-| Project | Description | Status |
-|---|---|---|
-| [Ansible Server Configuration](ansible/) | Automated Ubuntu server configuration and Nginx deployment using Ansible playbooks, reusable roles, and Jinja2 templates. | Completed |
-| [Python Automation Scripts](python/) | Python scripts for system administration, API testing, and workflow automation. | In Progress |
-| [Terraform AWS Infrastructure](terraform/) | Infrastructure as Code projects for provisioning and managing AWS resources. | Planned |
-| [DevSecOps CI/CD Pipeline](devsecops/) | CI/CD automation incorporating security scanning, testing, and secure deployment practices. | Planned |
-| [OpenShift Deployment](openshift/) | Container application deployment and configuration using OpenShift. | Planned |
-
-## Recently Completed
-
-### Ansible Server Configuration & Reusable Webserver Role
-
-- Provisioned an Ubuntu 24.04 virtual machine using Multipass.
-- Configured SSH connectivity between the Ansible control node and managed server.
-- Automated Nginx installation and configuration.
-- Created a reusable Ansible role with tasks, handlers, defaults, and Jinja2 templates.
-- Deployed a custom website to the Ubuntu server.
-- Verified idempotency through repeated playbook execution.
-- Documented the implementation and added deployment screenshots.
-
-[View Ansible Project](ansible/)
 
 ## 📚 Current Learning Focus
 
