@@ -158,9 +158,18 @@ The workflow performs:
 - Expand automated test coverage.
 - Add additional security and quality checks to the CI pipeline.
 
+## Screenshots
+
+### Bash Directory Analyzer Output
+![Bash Directory Analyzer Output](screenshots/bash-analyzer-output.png)
+
+### GitHub Actions CI Pipeline
+![GitHub Actions CI Success](screenshots/bash-analyzer-ci-success.png)
+
 ## Author
 
 Developed as part of my DevSecOps Engineering Portfolio.
 
 GitHub: [@stashag](https://github.com/stashag)
+
 
